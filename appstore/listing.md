@@ -1,6 +1,6 @@
 # App Store listing: Hidden Ranks
 
-Everything to paste into App Store Connect for version 1.0. Each section shows Apple's character limit.
+Everything to paste into App Store Connect for version 1.0, updated for 1.1 (new icon, subtitle, keywords and captioned screenshots; Nov 27 2026). Each section shows Apple's character limit.
 
 ## Name (30 characters at most)
 
@@ -8,11 +8,11 @@ Hidden Ranks
 
 ## Subtitle (30)
 
-Outwit a hidden enemy army
+Capture the flag strategy game
 
 ## Promotional text (170, can be changed any time without a review)
 
-Command 40 pieces on a 10 by 10 battlefield. Enemy ranks stay hidden until you fight. Play the computer or a friend online. Built to be played with VoiceOver.
+Bluff, deduce and capture the enemy Flag. Every enemy rank stays hidden until it fights. Play the computer offline or a friend online, fully playable with VoiceOver.
 
 ## Description (4,000)
 
@@ -38,7 +38,7 @@ Games against the computer work offline. No ads. Nothing to buy. No accounts. No
 
 ## Keywords (100, commas with no spaces)
 
-strategy,board game,hidden,ranks,flag,bluff,army,two player,online,voiceover,accessible,blind,war
+board,bluff,army,war,tactics,battle,deduction,two player,multiplayer,voiceover,accessible,blind
 
 ## Other fields
 
@@ -63,7 +63,7 @@ strategy,board game,hidden,ranks,flag,bluff,army,two player,online,voiceover,acc
 5. The top of the game, with online play
 6. Placing pieces by hand
 
-They're taken by `tools/screenshots.py` (see the README).
+Version 1.1 added a caption above each one: the plain screenshots are kept in `appstore/raw/`, and `tools/frame_screenshots.py` adds the captions from `appstore/captions.json`. The plain ones are taken by `tools/screenshots.py` (see the README).
 
 ## Content rights
 

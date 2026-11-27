@@ -1,0 +1,25 @@
+<!doctype html><html><body style="margin:0">
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#2c3a2a"/><stop offset="1" stop-color="#0f140f"/></radialGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2574a"/><stop offset="1" stop-color="#b8372c"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a86c4"/><stop offset="1" stop-color="#2d5e93"/></linearGradient>
+ <pattern id="stripes" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="34" height="34" fill="url(#blue)"/><rect width="14" height="34" fill="#000" opacity=".16"/></pattern>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#000" flood-opacity=".55"/></filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity=".05" stroke-width="4">
+ <path d="M0 128H1024M0 256H1024M0 384H1024M0 512H1024M0 640H1024M0 768H1024M0 896H1024M128 0V1024M256 0V1024M384 0V1024M512 0V1024M640 0V1024M768 0V1024M896 0V1024"/></g>
+<!-- hidden enemy tiles behind -->
+<g filter="url(#sh)">
+ <g transform="translate(250 330) rotate(-14)"><rect x="-150" y="-150" width="300" height="300" rx="46" fill="url(#blue)" stroke="#7fb2e6" stroke-width="10"/><text x="0" y="68" text-anchor="middle" font-family="Inter" font-weight="900" font-size="200" fill="#fff" opacity=".92">?</text></g>
+ <g transform="translate(774 330) rotate(14)"><rect x="-150" y="-150" width="300" height="300" rx="46" fill="url(#blue)" stroke="#7fb2e6" stroke-width="10"/><text x="0" y="68" text-anchor="middle" font-family="Inter" font-weight="900" font-size="200" fill="#fff" opacity=".92">?</text></g>
+</g>
+<!-- your flag tile in front -->
+<g filter="url(#sh)" transform="translate(512 610)">
+ <rect x="-235" y="-235" width="470" height="470" rx="70" fill="url(#red)" stroke="#f08a7e" stroke-width="14"/>
+ <rect x="-118" y="-150" width="28" height="320" rx="10" fill="#fff"/>
+ <path d="M-92 -150 C -20 -185, 40 -110, 140 -140 L 140 20 C 40 50, -20 -25, -92 10 Z" fill="#fff"/>
+ <rect x="-170" y="150" width="130" height="30" rx="12" fill="#fff"/>
+</g>
+</svg></body></html>

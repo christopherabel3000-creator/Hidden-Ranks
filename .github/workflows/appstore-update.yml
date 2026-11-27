@@ -1,0 +1,27 @@
+# Sends an App Store update (tools/appstore_update.py): new version text, subtitle, keywords, screenshots and
+# the newest build of the version in appstore/update.json, then submits it for review unless "check only".
+# Run the "iPhone app" workflow first so the build exists. Run from the Actions tab, or ask Claude.
+name: App Store update
+
+on:
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: "Only fill in and check, don't submit"
+        type: boolean
+        default: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fill in and submit
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          CHECK_ONLY: ${{ inputs.check_only }}
+        run: |
+          pip install --quiet pyjwt cryptography requests
+          python3 tools/appstore_update.py
